@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="16" fill="#292329" />
+  <rect x="3.5" y="3.5" width="57" height="57" rx="13" stroke="url(#goldGrad)" stroke-width="1.5" />
+  <!-- Delicate lotus / petal crest -->
+  <path
+    d="M32 11C28.5 16.5 28.5 21 32 25C35.5 21 35.5 16.5 32 11Z"
+    fill="url(#goldGrad)"
+  />
+  <path
+    d="M23.5 16C24.5 20.5 27.5 23.5 31 24.5C29 20.5 26.8 17.6 23.5 16Z"
+    fill="#F8E9ED"
+    opacity="0.9"
+  />
+  <path
+    d="M40.5 16C39.5 20.5 36.5 23.5 33 24.5C35 20.5 37.2 17.6 40.5 16Z"
+    fill="#F8E9ED"
+    opacity="0.9"
+  />
+  <!-- Stylized luxury "A" monogram -->
+  <path
+    d="M20.5 49L32 25.5L43.5 49"
+    stroke="url(#goldGrad)"
+    stroke-width="2.8"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M24.8 41.5H39.2"
+    stroke="#F8E9ED"
+    stroke-width="2.2"
+    stroke-linecap="round"
+  />
+  <circle cx="32" cy="52.5" r="1.8" fill="#D4AF73" />
+  <defs>
+    <linearGradient id="goldGrad" x1="14" y1="10" x2="50" y2="54" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F2D7A5" />
+      <stop offset="50%" stop-color="#D4AF73" />
+      <stop offset="100%" stop-color="#B94E70" />
+    </linearGradient>
+  </defs>
+</svg>
